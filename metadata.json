@@ -1,0 +1,7 @@
+{
+  "name": "Piña Finder",
+  "description": "Locate the best Piña Coladas in your area using AI and Google Maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
